@@ -24,8 +24,6 @@ pip install -r requirements.txt
 
 ## 4. Запуск бэктестинга
 
-1. Запустите Jupyter Notebook из активированного окружения:
-   ```bash
-   jupyter notebook
-   ```
-2. Откройте файл backtest2.ipynb и последовательно выполните все ячейки (Cell -> Run All)
+1. Запустите Jupyter Notebook из активированного окружения: jupyter notebook
+
+2. Откройте файл vega_project.ipynb и последовательно выполните все ячейки
